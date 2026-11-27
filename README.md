@@ -4,7 +4,8 @@
 # 一、背景分析
 ## 1.1 开发背景
 
-![采集目标](https://files.mdnice.com/user/32110/6686b2fd-182a-4311-aa22-8cd2a3fd131f.png)
+<img width="1080" height="196" alt="douyin_slogon" src="https://github.com/user-attachments/assets/81155639-6957-4852-aae3-4f3b3f780636" />
+
 
 众所周知，抖音是国内流量最为突出的短视频平台，拥有庞大的用户群体和超过亿级的日活跃用户。尤其是视频下方的评论区，蕴含着大量的挖掘潜力。通过收集抖音的评论数据，客户可以更深入地了解消费者对商品和品牌的看法与反馈，从而更有效地掌握消费者的喜好、需求和购买意图。
 
@@ -19,10 +20,10 @@
 
 ## 1.3 结果展示
 爬取结果1-作品数据：
-![作品数据.csv](https://files.mdnice.com/user/32110/8556e477-53bb-46d8-96c2-4ffd3d0a5185.png)
+<img width="1080" height="507" alt="image" src="https://github.com/user-attachments/assets/86293fde-ac8e-42e6-9d4a-53e54bdcdb89" />
 
 爬取结果2-评论数据：
-![评论数据.csv](https://files.mdnice.com/user/32110/8819ab00-dc4e-43c1-982d-a7a8bcb50f56.png)
+<img width="1080" height="506" alt="image" src="https://github.com/user-attachments/assets/4b6196d5-552d-44e8-add2-19d2c4e76ed5" />
 
 
 ## 1.4 演示视频
@@ -76,7 +77,7 @@ cookie获取方法：
 
 费用如下：
 ```python
-日卡：使用期限1天，19元。适合试用等临时场景
+日卡：使用期限1天，29元。适合试用等临时场景
 月卡：使用期限1个月，149元。适合短期采集需求
 季卡：使用期限3个月，349元。适合中期采集需求
 年卡：使用期限1年，799元。适合长期采集需求
